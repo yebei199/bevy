@@ -34,7 +34,7 @@ members = [
   "benches",
   # Internal tools that are not published.
   "tools/*",
-  # Bevy's error codes. This is a crate so we can automatically check all of the code blocks.
+  # Bevy's error codes. This is a crate so we can automatically check all the code blocks.
   "errors",
 ]
 exclude = [
