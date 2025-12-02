@@ -26,7 +26,7 @@ fn main() {
                 // This example relies on these specific viewport dimensions, so let's explicitly
                 // define them.
                 resolution: (1280, 720).into(),
-                resizable: false,
+                resizable: true,
                 ..Default::default()
             }),
             ..Default::default()
@@ -53,7 +53,8 @@ fn update(
             node.display = if *coords == *visible_tree {
                 Display::Flex
             } else {
-                Display::None
+                Display::Flex
+                // Display::None
             };
         }
     }
